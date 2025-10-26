@@ -2,11 +2,13 @@
 <img width="1126" height="347" alt="image" src="https://github.com/user-attachments/assets/0b04fb29-96d5-4ee4-8aa9-dc3f9febfced" />
 
 
-2)Sequence diagram  Get it from project src/main/plantuml/SequenceDiagram.svg
+2)Sequence diagram  Get it from project src/main/plantuml/SequenceDiagram.svg 
+Rightclick and open image in new window
 
  
 3)Class diagram  Get it from project src/main/plantuml/ClassDiagram.svg
- 
+Rightclick and open image in new window
+
 4)How to Run Application:
 1)Get postman or any Browser is fine too
 
