@@ -3,8 +3,6 @@
 
 
 2)Sequence diagram  Get it from project src/main/plantuml/SequenceDiagram.svg
-<img width="2198" height="1282" alt="SequenceDiagram" src="https://github.com/user-attachments/assets/ed809884-b6c4-44e8-82dd-02119750a919" />
-
 
  
 3)Class diagram  Get it from project src/main/plantuml/ClassDiagram.svg
