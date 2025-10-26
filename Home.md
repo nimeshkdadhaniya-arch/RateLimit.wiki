@@ -17,6 +17,11 @@ To test SlideWindowLog per User hit
 For User1: http://localhost:8082/api/limit?type=SLIDING_WINDOW_LOG_USER&key=userid1
 Here for user2 :http://localhost:8082/api/limit?type=SLIDING_WINDOW_LOG_USER&key=userid2
 
+Type can be of following values:
+  TOKEN_BUCKET -->global ratelimiter only "type" as requestParam is supported
+  FIXED_WINDOW-->global ratelimiter only "type" as requestParam is supported
+  SLIDING_WINDOW_LOG-->global ratelimiter only "type" as requestParam is supported
+  SLIDING_WINDOW_LOG_USER--> ratelimiter "type" and "key" (userid,ipadrress,etc..) as requestParam is supported
  
 5) RateLimit ideal solution  : in current project redit and rulecache is not implemented.
 Ratelimit service can be scaled horizontally, Queue is global.
